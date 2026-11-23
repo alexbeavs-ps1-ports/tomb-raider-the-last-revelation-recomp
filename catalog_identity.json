@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Tomb Raider - The Last Revelation",
+    "id": "SLUS-00885",
+    "boot_exe": "slus_008.85"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "USA",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Tomb Raider - The Last Revelation (USA) (Rev 1).cue",
+    "bin_name": "Tomb Raider - The Last Revelation (USA) (Rev 1).bin",
+    "track_counts": [
+      1
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 737951760,
+      "md5": "e9d8332f6551671008965f09594a167b",
+      "sha1": "98b4f885c2a13cfe489d754a014b716be8cdc764",
+      "crc32": "ebcb6995"
+    },
+    "disc_fp": "80fc0ced08e1af6a8308b598dea228c94d4ee1aa42a8bf98d7005e11241bb6b7"
+  },
+  "exe": {
+    "load_address": "0x00010000",
+    "entry_pc": "0x0006FF8C",
+    "text_size": "0x00098000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 1081,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

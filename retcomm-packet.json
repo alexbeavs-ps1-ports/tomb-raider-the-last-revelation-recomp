@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "tomb-raider-the-last-revelation-psx",
+  "name": "Tomb Raider - The Last Revelation",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "tomb-raider-the-last-revelation-recomp",
+  "rom_identity": {
+    "crc32": [
+      "ebcb6995"
+    ],
+    "md5": [
+      "e9d8332f6551671008965f09594a167b"
+    ],
+    "sha1": [
+      "98b4f885c2a13cfe489d754a014b716be8cdc764"
+    ],
+    "disc_serials": [
+      "SLUS-00885"
+    ],
+    "sizes": [
+      737951760
+    ],
+    "filenames": [
+      "Tomb Raider - The Last Revelation (USA) (Rev 1).cue",
+      "Tomb Raider - The Last Revelation (USA) (Rev 1).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "80fc0ced08e1af6a8308b598dea228c94d4ee1aa42a8bf98d7005e11241bb6b7"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/tomb-raider-the-last-revelation-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "tomb-raider-the-last-revelation-*-windows-x64.zip",
+      "linux-x64": "tomb-raider-the-last-revelation-*-linux-x64.zip",
+      "macos-arm64": "tomb-raider-the-last-revelation-*-macos-arm64.zip",
+      "macos-x64": "tomb-raider-the-last-revelation-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "tomb_raider_the_last_revelation.exe",
+    "linux": "tomb_raider_the_last_revelation",
+    "macos": "tomb_raider_the_last_revelation"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/tomb-raider-the-last-revelation-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

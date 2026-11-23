@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Tomb Raider - The Last Revelation"
+id = "SLUS-00885"
+players = 1
+exe = "disc/slus_008.85"
+disc = "disc/Tomb Raider - The Last Revelation (USA) (Rev 1).cue"
+discs = ["disc/Tomb Raider - The Last Revelation (USA) (Rev 1).cue"]
+disc_serials = ["SLUS-00885"]
+load_address = "0x00010000"
+entry_pc = "0x0006FF8C"
+text_size = "0x00098000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Tomb Raider - The Last Revelation (USA) (Rev 1).bin"
+cue_name = "Tomb Raider - The Last Revelation (USA) (Rev 1).cue"
+boot_exe = "slus_008.85"
+known_sizes = [737951760]
+known_md5 = [
+  "e9d8332f6551671008965f09594a167b",
+]
+known_sha1 = [
+  "98b4f885c2a13cfe489d754a014b716be8cdc764",
+]
+known_crc32 = [
+  "ebcb6995",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH1001.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Tomb Raider - The Last Revelation Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "80fc0ced08e1af6a8308b598dea228c94d4ee1aa42a8bf98d7005e11241bb6b7"
